@@ -1,0 +1,1 @@
+Perfect way to migrate from one version to another: https://github.com/tianon/docker-postgres-upgrade
