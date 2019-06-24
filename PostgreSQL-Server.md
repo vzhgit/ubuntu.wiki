@@ -1,1 +1,1 @@
-Perfect way to migrate from one version to another: https://github.com/tianon/docker-postgres-upgrade
+Perfect way (through `pg_upgrade`) to migrate from one version to another: https://github.com/tianon/docker-postgres-upgrade
