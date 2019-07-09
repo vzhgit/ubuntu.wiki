@@ -1,0 +1,14 @@
+# Authentication with Wincred
+> If you use Https to communicate with your git repository, Es, Github or VisualStudioOnline, you usually setup credential manager to avoid entering credential for each command that contact the server. With latest versions of git you can configure wincred with this simple command.
+
+`git config --global credential.helper wincred`
+
+> If you use wincred for credential.helper, git is storing your credentials in standard windows Credential Manager
+
+http://www.codewrecks.com/blog/index.php/2015/06/23/git-for-windows-getting-invalid-username-or-password-with-wincred/
+
+# How do I revert all local changes in Git managed project to previous state?
+
+`git checkout .`
+
+https://stackoverflow.com/questions/1146973/how-do-i-revert-all-local-changes-in-git-managed-project-to-previous-state
