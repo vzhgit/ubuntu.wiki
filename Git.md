@@ -1,3 +1,12 @@
+# Auto update
+```
+sudo add-apt-repository ppa:git-core/ppa -y
+sudo apt-get update
+sudo apt-get install git -y
+```
+If your system doesn't have add-apt-repository, you can install it via:
+`sudo apt-get install python-software-properties software-properties-common`
+
 # Authentication with Wincred
 > If you use Https to communicate with your git repository, Es, Github or VisualStudioOnline, you usually setup credential manager to avoid entering credential for each command that contact the server. With latest versions of git you can configure wincred with this simple command.
 
