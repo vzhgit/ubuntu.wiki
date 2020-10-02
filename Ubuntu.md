@@ -23,3 +23,16 @@ sudo apt-key adv --refresh-keys --keyserver keyserver.ubuntu.com
 
 # Turn on swap file:
 [How To Add Swap Space on Ubuntu 18.04](How-To-Add-Swap-Space-on-Ubuntu-18.04)
+
+# Systemd logs (`journalctl`) are too large and slow
+To limit log files to a specific size systemd provides a vacuum feature to "suck out" older information from log files.
+```
+journalctl --vacuum-size=200M
+```
+To archive:
+```
+> journalctl --disk-usage
+Archived and active journals take up 136.0M on disk.
+```
+
+And set SystemMaxUse=200M in /etc/systemd/journald.conf.
