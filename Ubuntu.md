@@ -3,6 +3,11 @@
 sudo apt update && sudo apt upgrade && sudo apt autoremove -y && cat /var/run/reboot-required
 ```
 
+# Cool Tools
+* [fzf](https://github.com/junegunn/fzf)
+* [bat](https://github.com/sharkdp/bat)
+* [fd](https://github.com/sharkdp/fd)
+
 # Add Alias 
 only for current session:
 ```
