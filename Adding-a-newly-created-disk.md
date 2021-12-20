@@ -16,3 +16,4 @@ edit fstab file ` sudo nano -Bw /etc/fstab`
 ```
 UUID=cff68eb8-1334-45fe-bc3a-f92234092603       /<mount point>        ext4   defaults        0 2
 ```
+And execute `sudo mount -a` command to automatically mound everything from `/etc/fstab` file
