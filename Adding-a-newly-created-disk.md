@@ -15,4 +15,4 @@ or you can find it in a list of all UUIDs `sudo blkid`
 edit fstab file ` sudo nano -Bw /etc/fstab`
 ```
 UUID=cff68eb8-1334-45fe-bc3a-f92234092603       /<mount point>        ext4   defaults        0 2
-``
+```
