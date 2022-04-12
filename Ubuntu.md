@@ -25,6 +25,8 @@ _if after apt update command you see:_
 ```bash
 sudo apt-key adv --refresh-keys --keyserver keyserver.ubuntu.com
 ```
+# Manage disks
+[Manage a disk](Manage-a-disk)
 
 # Turn on swap file:
 [How To Add Swap Space on Ubuntu 18.04](How-To-Add-Swap-Space-on-Ubuntu-18.04)
