@@ -31,6 +31,13 @@ sudo apt-key adv --refresh-keys --keyserver keyserver.ubuntu.com
 # Turn on swap file:
 [How To Add Swap Space on Ubuntu 18.04](How-To-Add-Swap-Space-on-Ubuntu-18.04)
 
+# Manage permissions
+## Copy File Permissions to Another File
+`chmod --reference=reference_file file`
+## Copy File Ownership to Another File
+is the same:
+`chown --reference=reference_file file`
+
 # Systemd logs (`journalctl`) are too large and slow
 To limit log files to a specific size systemd provides a vacuum feature to "suck out" older information from log files.
 ```
