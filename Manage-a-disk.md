@@ -1,3 +1,15 @@
+## Extend a file system on an extended volume.
+1. umounnt `/dev/whatever`
+2. e2fsck /dev/whatever (just to find out whether you are on the safe side)
+2. parted (firstly switch to bytes via `unit B` command to extend as much as possible)
+3. resize2fs /dev/whatever
+4. Remount your partition by `sudo mount -a`
+
+Links:
+* https://www.tecmint.com/parted-command-to-create-resize-rescue-linux-disk-partitions/
+* https://serverfault.com/questions/509468/how-to-extend-an-ext4-partition-and-filesystem
+
+## Adding a newly created disk
 After you added a disk in a portal `sudo fdisk -l` prints a list if available disks and mounts:
 For example **sdc** is a newly created disk
 ```
