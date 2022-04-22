@@ -49,7 +49,11 @@ To archive:
 Archived and active journals take up 136.0M on disk.
 ```
 
-And set SystemMaxUse=200M in /etc/systemd/journald.conf.
+to set value a permanently:
+set `SystemMaxUse=200M` in `/etc/systemd/journald.conf` file and restarts the service:
+```
+systemctl restart systemd-journald
+```
 
 # Yarn package and so on ... key expiry date updated (EXPKEYSIG ...)
 Universal command to fix this issue for many different packages that have this issue:
