@@ -86,3 +86,11 @@ For directories it's possible to exclude one or more directories using the --exc
 grep --exclude-dir={dir1,dir2,*.dst} -rnw '/path/to/somewhere/' -e "pattern"
 ```
 This works very well for me, to achieve almost the same purpose like yours.
+
+How do I get back to nano after hitting Ctrl-Z
+```
+#List your jobs
+jobs
+#Bring a job to the foreground
+fg 1
+```
