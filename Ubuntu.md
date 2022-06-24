@@ -38,6 +38,12 @@ sudo apt-key adv --refresh-keys --keyserver keyserver.ubuntu.com
 is the same:
 `chown --reference=reference_file file`
 
+#Execute sudo without password
+```
+echo "$USER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/$USER
+sudo chmod --reference /etc/sudoers.d/README /etc/sudoers.d/$USER
+```
+
 # Systemd logs (`journalctl`) are too large and slow
 To limit log files to a specific size systemd provides a vacuum feature to "suck out" older information from log files.
 ```
