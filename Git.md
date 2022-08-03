@@ -23,5 +23,6 @@ http://www.codewrecks.com/blog/index.php/2015/06/23/git-for-windows-getting-inva
 https://stackoverflow.com/questions/1146973/how-do-i-revert-all-local-changes-in-git-managed-project-to-previous-state
 
 # Git: See more context in a diff
+https://makandracards.com/makandra/42698-git-see-more-context-in-a-diff
 Using the -U parameter you can change how many lines are shown above and below a changed section.
 E.g. `git diff -U10` will show 10 lines above and below.
